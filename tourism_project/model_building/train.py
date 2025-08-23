@@ -17,7 +17,7 @@ from huggingface_hub.utils import RepositoryNotFoundError, HfHubHTTPError
 import mlflow
 
 mlflow.set_tracking_uri("http://localhost:6000")
-mlflow.set_experiment("tourism-package-prediction-Production-Experiment")
+mlflow.set_experiment("Tourism-Package-Prediction-Production-Experiment")
 
 api = HfApi()
 
